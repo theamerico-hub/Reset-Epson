@@ -1,7 +1,7 @@
 {
   "versao": "0.2.0",
-  "notas": "Vers\u00e3o inicial.",
-  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/latest",
-  "sha256": "",
+  "notas": "Versão inicial.",
+  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/latest/download/ResetEpson.exe",
+  "sha256": "09d2034d815a926543c0cca02b5da5a855139af043344e35a2f0ec91357a881b",
   "assinatura": ""
 }
