@@ -1,7 +1,7 @@
 {
-  "versao": "0.2.0",
-  "notas": "Versão inicial.",
+  "versao": "1.0.0",
+  "notas": "Versão 1.0.0 — tela de carregamento, barra de progresso, histórico de resets, status/erro da impressora, manutenção (jatos e limpeza), confirmação de modelo, multi-idioma (PT/ES/EN) e instalador.",
   "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/latest/download/ResetEpson.exe",
-  "sha256": "09d2034d815a926543c0cca02b5da5a855139af043344e35a2f0ec91357a881b",
-  "assinatura": ""
+  "sha256": "d1d07aaceb5507f46a3a1f35ee6b05627f8aaeed1638df4e5012812efad9ddf0",
+  "assinatura": "I1uKCwHNrfCyVTv8yCf9s+c4MIhivNa7V1FL6Plgaxrq9tVLSEnOGjC/uttoodAETR13PtWBTliYNHCtBgFiCA=="
 }
