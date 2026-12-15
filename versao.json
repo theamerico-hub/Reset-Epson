@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.0",
-  "notas": "Novo nome Infor Reset e logo nova. Licença avulsa (1 reset). Troca de computador pelo suporte. Modo portátil para pendrive.",
-  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.0/ResetEpson.exe",
-  "sha256": "5ef35ba4cfb5ebc45720d47a7ba37ce3aed4211ad0c716b44d9cc8e4c7739983",
-  "assinatura": "fh3VhiG0JgRewegx0HX8sQbD4LuoB3JdOM/DUQKVUyTGohcGCYNkAtlMU168U1KfiJ7yE1CAyT3AmA5dEO5FBQ=="
+  "versao": "1.2.1",
+  "notas": "Atualização de segurança da licença. Abra uma vez com internet depois de atualizar para confirmar sua licença.",
+  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.1/ResetEpson.exe",
+  "sha256": "a6bf56357fc266caff384e473291dbc9d3903a7e762c4573156abba072404bf3",
+  "assinatura": "7TXqq9lYt694SEhoGcgsnZQHJ98xPumkSqiL8Ml/PZiLnBR/yNDivs3u/nrEyVdWK/OFVdIGW3jTVaFv4v0uCw=="
 }
