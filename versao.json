@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.4",
-  "notas": "Agora o Infor Reset também tem versão para Linux. Melhorias internas de compatibilidade e mensagens mais claras quando a impressora não responde pelo USB.",
-  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.4/ResetEpson.exe",
-  "sha256": "b56006bec6e3738fe593060873ca636050e59c2de3921c4df66d8998c1359a19",
-  "assinatura": "h0qZGTTeHi+W/e9gJTfvxpYSvPhazn6zgEv3TmTKfde17MmL0Ve/ZP4nxASZXZPfOneTapfC28LCpBMD1pNLCg=="
+  "versao": "1.2.5",
+  "notas": "Corrigido: a janela de ativação escondia o botão Ativar em algumas telas. Agora também dá para ativar apertando Enter.",
+  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.5/ResetEpson.exe",
+  "sha256": "afed58d3d224da16a1ebda98d7ddd14784136d2863aa6d95f4674468d2635acf",
+  "assinatura": "smtJD416GeQxsEFWvb1fwbdDoaTe2Iy9Fzk46oXK6BV+TZRdvffBdt6goap8AF7jbVzXAgGuSgA8PN65rawHCg=="
 }
