@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.1",
-  "notas": "Atualização de segurança da licença. Abra uma vez com internet depois de atualizar para confirmar sua licença.",
-  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.1/ResetEpson.exe",
-  "sha256": "a6bf56357fc266caff384e473291dbc9d3903a7e762c4573156abba072404bf3",
-  "assinatura": "7TXqq9lYt694SEhoGcgsnZQHJ98xPumkSqiL8Ml/PZiLnBR/yNDivs3u/nrEyVdWK/OFVdIGW3jTVaFv4v0uCw=="
+  "versao": "1.2.2",
+  "notas": "Detecta a impressora sozinho ao abrir e reconecta depois de desligar e ligar. Corrigido o erro ao restaurar o backup.",
+  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.2/ResetEpson.exe",
+  "sha256": "d05cf100923e5c4e8923a9b1bd1a26034ebb667fd9790ddb17f511f07dc19770",
+  "assinatura": "XIUN7cR0A0miKgHu+GSS+NJBVyk/WaN2HT+IReap0VTsad4csJM2KJvyIMOtaW3E0GvBIItYVdH2jNVed1tlAQ=="
 }
