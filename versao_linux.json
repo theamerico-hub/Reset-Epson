@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.5",
-  "notas": "Corrigido: a janela de ativação escondia o botão Ativar em algumas telas. Agora também dá para ativar apertando Enter.",
-  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.5/InforReset-x86_64.AppImage",
-  "sha256": "c09d67a19f55e24a464a068a1e3ca3e488dd92bee0b4eeeef6d6794a605af264",
-  "assinatura": "LQFB1K6LEhe4sn0XC/R6nhRqnu5IX67eyNiiLHtF9KuNlrwtmymtyCn2sVf+ZsKRxu8xPd/J2ELlZYOHAVRJCA=="
+  "versao": "1.2.6",
+  "notas": "Agora dá para detectar a impressora e ler as almofadas sem licença. A licença só é pedida na hora de resetar, restaurar backup, fazer manutenção ou imprimir o teste.",
+  "url_download": "https://github.com/theamerico-hub/Reset-Epson/releases/download/v1.2.6/InforReset-x86_64.AppImage",
+  "sha256": "e30470b2824cb1d5cd9546a4f79a005a9d89006db775a355ca73f787f666abc8",
+  "assinatura": "p14uhLDz49pq/ZgjjBvG8Tg3GvyFEK/V8Cqf3dwOfKZ/R2cDrZspMs6cnz+tLtnpnq7/B2Nsc3+/gVJIkwOSBA=="
 }
