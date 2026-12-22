@@ -1,0 +1,7 @@
+{
+  "versao": "1.2.7",
+  "notas": "A edição para Windows 7 e 8 agora se chama Infor Reset Legacy. A partir desta versão, as atualizações são instaladas sozinhas ao abrir o programa.",
+  "url_download": "https://raw.githubusercontent.com/theamerico-hub/Reset-Epson/ee740741a09a3ac063d1fde59a1c5587d64d2612/legacy/InforReset_Legacy.exe",
+  "sha256": "44cdce38822a7fce7905ad1844059f7f20615b218933c74b1ac306e2807280fd",
+  "assinatura": "HailqHViDLEHL3GPrsRDWxQ1SS8Z2i3eCsp3CRBuAlB6VSM91f32RwFK52UIcQFgU3tb6D3x5ZDwkluOqRDyDg=="
+}
